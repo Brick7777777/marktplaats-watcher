@@ -12,13 +12,7 @@
     "exclude": ["gezocht", "lege doos"]
   },
   {
-    "query": "lego 10194",
-    "min_price": null,
-    "max_price": 1000,
-    "exclude": ["gezocht", "lege doos"]
-  },
-  {
-    "query": "lego 10259",
+    "query": "lego 76912",
     "min_price": null,
     "max_price": 1000,
     "exclude": ["gezocht", "lege doos"]
